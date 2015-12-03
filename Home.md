@@ -1,6 +1,6 @@
 # Krzysiu Gimp Plugin Pack
 ## Plugin list
-+ [Highlight selection](Highlight selection) - fill selection with color and border it
++ [Highlight selection](Highlight selection) <sub>`select-highlight.py`</sub> - fill selection with color and border it
 
 ## Installation
 1. Download selected plugin (.py file) or whole pack
