@@ -1,6 +1,7 @@
 # Krzysiu Gimp Plugin Pack
 ## Plugin list
 + [Highlight selection](Highlight selection) <sub>`select-highlight.py`</sub> - fill selection with color and border it
++ [Cloudy background](Cloudy background) <sub>`cloudy-background.py`</sub> - renders clouds, very nice for backgrounds
 
 ## Installation
 1. Download selected plugin (.py file) or whole pack
