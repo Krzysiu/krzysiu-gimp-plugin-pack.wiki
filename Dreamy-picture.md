@@ -2,6 +2,7 @@ Gimp plugin, variation of Orton effect. The results looks kind of dreamy, surrea
 
 ## Result
 <sub>[See the full size](http://download.krzysiu.net/gimp-plugin-pack/dreamy-picture-big.jpg)</sub>
+
 ![Example use](http://download.krzysiu.net/gimp-plugin-pack/dreamy-picture-small.jpg)
 
 ## Usage
