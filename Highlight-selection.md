@@ -4,7 +4,7 @@ Gimp plugin which allows to fill selection with color and border it in a simple 
 ![Example use](http://download.krzysiu.net/gimp-plugin-pack/select-highlight-example.jpg)
 
 ## Usage
-+ Choose plugin from menu: `Filters`>`Krzysiu`>`Highlight selection`<br><sup>Protip! To move it, edit line  `"<Image>/Filters/Krzysiu/Highlight selection"`<br>Protip 2! You can create a new layer to keep original image intact.</sup>
++ Choose plugin from menu: `Filters`>`Krzysiu`>`Highlight selection...`<br><sup>Protip! To move it, edit line  `"<Image>/Filters/Krzysiu/Highlight selection"`<br>Protip 2! You can create a new layer to keep original image intact.</sup>
 + Set your settings or rely on default
 + To repeat, select another part of image and press `CTRL+F` (repeat last filter)
 

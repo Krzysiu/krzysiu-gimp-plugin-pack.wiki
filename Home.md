@@ -2,6 +2,8 @@
 ## Plugin list
 + [Highlight selection](Highlight selection) <sub>`select-highlight.py`</sub> - fill selection with color and border it
 + [Render cloudy background](Render cloudy background) <sub>`cloudy-background.py`</sub> - renders random clouds/gradients in chosen color, very nice for backgrounds
++ [Dreamy picture](Dreamy picture) <sub>`dreamy-picture.py`</sub> - variation of Orton effect - creates dream alike pictures - glowing objects with intense colors
++ [Add number layers](Add number layers) <sub>`add-number-layers.py`</sub> - generates layers with numbers - possible aligning, formatting (like *001*), applying background for generated layers and a lot more
 
 ## Installation
 1. Download selected plugin (.py file) or whole pack
