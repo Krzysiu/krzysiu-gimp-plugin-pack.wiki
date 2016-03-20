@@ -4,6 +4,7 @@
 + [Render cloudy background](Render cloudy background) <sub>`cloudy-background.py`</sub> - renders random clouds/gradients in chosen color, very nice for backgrounds
 + [Dreamy picture](Dreamy picture) <sub>`dreamy-picture.py`</sub> - variation of Orton effect - creates dream alike pictures - glowing objects with intense colors
 + [Add number layers](Add number layers) <sub>`add-number-layers.py`</sub> - generates layers with numbers - possible aligning, formatting (like *001*), applying background for generated layers and a lot more
++ [Animate hue](Animate hue) <sub>`animate-hue.py`</sub> - generates colorized layers, which are ready to use for GIF animation
 
 ## Installation
 1. Download selected plugin (.py file) or whole pack
