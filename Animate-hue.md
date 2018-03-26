@@ -1,7 +1,8 @@
-Gimp plugin which generates layers with different hue ("colorize"). Layer naming is compatibile with GIF animations.
+Gimp plugin which generates layers with different hue ("colorize"). Layer naming is compatibile with GIF animations. The possible results aren't limited to animation - see example #2.
 
 ## Result
-![Example use](http://download.krzysiu.net/gimp-plugin-pack/animate-hue.gif)
+![Example #1 - animation](http://download.krzysiu.net/gimp-plugin-pack/animate-hue.gif)
+![Example #2 - tiled layers](http://download.krzysiu.net/gimp-plugin-pack/animate-hue-tiles.jpg)
 
 ## Usage
 + Select the part of image which you want to animate or don't select anything to use currect layer
