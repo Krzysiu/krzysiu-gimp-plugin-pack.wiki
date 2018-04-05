@@ -1,11 +1,11 @@
 # Krzysiu Gimp Plugin Pack
 ## Plugin list
-+ [Highlight selection](../Highlight-selection) <sub>`select-highlight.py`</sub> - fill selection with color and border it
-+ [Render cloudy background](../Render-cloudy-background) <sub>`cloudy-background.py`</sub> - renders random clouds/gradients in chosen color, very nice for backgrounds
-+ [Dreamy picture](../Dreamy-picture) <sub>`dreamy-picture.py`</sub> - variation of Orton effect - creates dream alike pictures - glowing objects with intense colors
-+ [Add number layers](../Add-number-layers) <sub>`add-number-layers.py`</sub> - generates layers with numbers - possible aligning, formatting (like *001*), applying background for generated layers and a lot more
-+ [Animate hue](../Animate-hue) <sub>`animate-hue.py`</sub> - generates colorized layers, which are ready to use for GIF animation
-+ [Watermark file with SVG](../Watermark-file-with-SVG) <sub>`watermark-image.py`</sub> - adds SVG watermark to image with relative size and margins
++ [Highlight selection](../wiki/Highlight-selection) <sub>`select-highlight.py`</sub> - fill selection with color and border it
++ [Render cloudy background](../wiki/Render-cloudy-background) <sub>`cloudy-background.py`</sub> - renders random clouds/gradients in chosen color, very nice for backgrounds
++ [Dreamy picture](../wiki/Dreamy-picture) <sub>`dreamy-picture.py`</sub> - variation of Orton effect - creates dream alike pictures - glowing objects with intense colors
++ [Add number layers](../wiki/Add-number-layers) <sub>`add-number-layers.py`</sub> - generates layers with numbers - possible aligning, formatting (like *001*), applying background for generated layers and a lot more
++ [Animate hue](../wiki/Animate-hue) <sub>`animate-hue.py`</sub> - generates colorized layers, which are ready to use for GIF animation
++ [Watermark file with SVG](../wiki/Watermark-file-with-SVG) <sub>`watermark-image.py`</sub> - adds SVG watermark to image with relative size and margins
 
 ## Installation
 1. Download selected plugin (.py file) or whole pack
