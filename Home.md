@@ -6,6 +6,7 @@
 + [Add number layers](../wiki/Add-number-layers) <sub>`add-number-layers.py`</sub> - generates layers with numbers - possible aligning, formatting (like *001*), applying background for generated layers and a lot more
 + [Animate hue](../wiki/Animate-hue) <sub>`animate-hue.py`</sub> - generates colorized layers, which are ready to use for GIF animation
 + [Watermark file with SVG](../wiki/Watermark-file-with-SVG) <sub>`watermark-image.py`</sub> - adds SVG watermark to image with relative size and margins
++ [SVG to multisize icon](../wiki/SVG-to-multisize-icon) <sub>`svg-to-multisize-icon.py`</sub> - imports SVG file to create multisize icon. It utilizes the vector imaging power by importing different sizes - not just resizing in Gimp
 
 ## Installation
 1. Download selected plugin (.py file) or whole pack
