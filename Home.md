@@ -7,6 +7,7 @@
 + [Animate hue](../wiki/Animate-hue) <sub>`animate-hue.py`</sub> - generates colorized layers, which are ready to use for GIF animation
 + [Watermark file with SVG](../wiki/Watermark-file-with-SVG) <sub>`watermark-image.py`</sub> - adds SVG watermark to image with relative size and margins
 + [SVG to multisize icon](../wiki/SVG-to-multisize-icon) <sub>`svg-to-multisize-icon.py`</sub> - imports SVG file to create multisize icon. It utilizes the vector imaging power by importing different sizes - not just resizing in Gimp
++ [Bounce animation](../wiki/Bounce-animation) <sub>`bonuce-animation.py`</sub> - converts animation to infinite loop (e.g. `1 2 3 4 <sub>1 2 3 4 1 2...</sub>` to `1 2 3 4 <sub>3 2 1 2 3 4 3...</sub>`
 
 ## Installation
 1. Download selected plugin (.py file) or whole pack
