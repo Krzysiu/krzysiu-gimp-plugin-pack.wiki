@@ -2,8 +2,12 @@ Gimp plugin which creates effect of bounced animation, so it can be played in in
 
 ## Result
 Numbers on the top aren't the result of the plugin - they show layer list and active layer/frame.
-![Animation](http://download.krzysiu.net/gimp-plugin-pack/bounce-after.gif)
+
+Starting animation:
 ![Bounced animation](http://download.krzysiu.net/gimp-plugin-pack/bounce-before.gif)
+
+Result:
+![Animation](http://download.krzysiu.net/gimp-plugin-pack/bounce-after.gif)
 
 ## Preferences
 + **Name prefix of copied layers** - adds given text **before** the name of the copied layers
