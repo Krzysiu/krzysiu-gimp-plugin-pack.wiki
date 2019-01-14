@@ -8,6 +8,7 @@
 + [Watermark file with SVG](../wiki/Watermark-file-with-SVG) <sub>`watermark-image.py`</sub> - adds SVG watermark to image with relative size and margins
 + [SVG to multisize icon](../wiki/SVG-to-multisize-icon) <sub>`svg-to-multisize-icon.py`</sub> - imports SVG file to create multisize icon. It utilizes the vector imaging power by importing different sizes - not just resizing in Gimp
 + [Bounce animation](../wiki/Bounce-animation) <sub>`bonuce-animation.py`</sub> - converts animation to infinite loop (e.g. `1 2 3 4 <sub>1 2 3 4 1 2...</sub>` to `1 2 3 4 <sub>3 2 1 2 3 4 3...</sub>`
++ [Multiply canvas size](../wiki/Multiply-canvas-size) <sub>`multiply-canvas-size.py`</sub> - multiplies canvas size (e.g. width x2, height x3) and optionally adds guide lines
 
 ## Installation
 1. Download selected plugin (.py file) or whole pack
