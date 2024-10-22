@@ -10,6 +10,7 @@ Gimp plugin which allows to fill selection with color and border it in a simple 
 
 ## Preferences
 + Color and opacity of the background
++ ![New feature](https://github.com/Krzysiu/krzysiu-gimp-plugin-pack/assets/2560298/e596448a-e031-4f0e-8a6f-6592225b9e38) Select "Use background color for border" if you want plugin to ignore border color and just reuse color of the background
 + Color, opacity, round radius and size of the border
 + Border type - position relative to the selection<br><sup>*Outer* is outside selection, *Inner* is inside and *Middle* makes the selection middle of the border (in 4 px wide middle border it will be 2 px outside selection and 2 px inside)</sup>
 
