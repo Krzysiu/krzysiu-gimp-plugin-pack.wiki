@@ -12,7 +12,8 @@ Inverted colors, top-left corner, 8% of image size, 3% margin, 22% opacity<br>
 The watermark file have to be an SVG file which Gimp can open. Such file can be created using open source editor with native SVG support - [Inkscape](https://inkscape.org/). The watermark file needs to fit certain requirements:
 * transparent background
 * no margins (Inkscape: File>Document Properties...>Resize page to content...>Resize page to drawing or selection)
-* for "Watermark color" option: solid black
+* for "Watermark color" option: dark version
+* ![New feature](https://github.com/Krzysiu/krzysiu-gimp-plugin-pack/assets/2560298/e596448a-e031-4f0e-8a6f-6592225b9e38) second, light version with the same file name, but with `-light` suffix (for e.g. if your watermark file is `c:\foo\bar.svg`, then light version should be `c:\foo\bar-light.svg` - if light version won't be provided, plugin will simply invert colors.
 * the size of the watermark should be minimally as large as the largest rendered watermark<br><sup>Example: if the biggest image we watermark is 10&nbsp;000 px wide and the biggest watermark we use is 20%, the vector drawing width have to be at least 2000 px wide</sup>
 * preferably opaque, as plugin handles opacity by itself
 
@@ -27,12 +28,16 @@ There are a few ways to choose the watermark file.
 * **Watermark width (% of image)** - size of the watermark relative to watermarked image
 * **Margin (% of image)** - margin from the border relative to watermarked image
 * **Position** - the corner where the watermark will be placed
-* ![New feature](https://github.com/Krzysiu/krzysiu-gimp-plugin-pack/assets/2560298/e596448a-e031-4f0e-8a6f-6592225b9e38) **Blending mode** - blending mode (layer mode) for blending watermark. Usually overlay (with 100% opacity and if needed duplicating watermark) produces good results. All modes are available, except legacy.
+*  **Blending mode** - blending mode (layer mode) for blending watermark. Usually overlay (with 100% opacity and if needed duplicating watermark) produces good results. All modes are available, except legacy.
 * **Opacity (%)** - opacity of the watermark
 * ![New feature](https://github.com/Krzysiu/krzysiu-gimp-plugin-pack/assets/2560298/e596448a-e031-4f0e-8a6f-6592225b9e38) **Watermark color** - if watermark is black (as per the watermark file recommendations section), you can use 
-   - Black to use original color
-   - White to invert colors (i.e. white)
-   - ![New feature](https://github.com/Krzysiu/krzysiu-gimp-plugin-pack/assets/2560298/e596448a-e031-4f0e-8a6f-6592225b9e38) Auto for crude and kind of slow autodetectionm but with rather good results - it will make watermark white for dark backgrounds and black for light
+   - Dark - in other words given/original file
+   - [New feature](https://github.com/Krzysiu/krzysiu-gimp-plugin-pack/assets/2560298/e596448a-e031-4f0e-8a6f-6592225b9e38) Light - if there's file with suffix -light (see The watermark file recommendations for example), use it, if not, invert colors
+   - Auto for crude and kind of slow autodetection but with rather good results - it will make watermark light version for dark backgrounds and dark for light
+## Color setting with additional file (with -light suffix):
+![Color setting with additional file (with -light suffix):](https://github.com/user-attachments/assets/b39ca0c7-3d1b-4ca2-8895-a3efa8dd9f65)
+## Color setting without additional file (old style)
+![Color setting without additional file (old style)](https://github.com/user-attachments/assets/6042c2f6-9dd1-410c-a69a-a251c9316c7b)
 
 # Known issues
 If you encounter problems with watermark, just open it in Gimp to see how Gimp renders it. For compatibility reasons it's a good practice to convert text and strokes to path. The latter is needed only if you use stroke style with caps (like arrows). 
